@@ -1,0 +1,13 @@
+# robots.txt — Rwanda Biz Hub
+# Site URL: https://hongsamastudio.github.io/Rwanda-biz-hub/
+#
+# NOTE: crawlers read robots.txt only from the host root
+# (https://hongsamastudio.github.io/robots.txt), not from a project sub-path.
+# This file is kept here so the rule travels with the repository and takes
+# effect as soon as the site is served from its own domain or from the host root.
+# Until then, submit the sitemap directly in Google Search Console / Bing Webmaster Tools.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://hongsamastudio.github.io/Rwanda-biz-hub/sitemap.xml
